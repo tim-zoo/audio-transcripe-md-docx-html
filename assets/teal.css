@@ -1,0 +1,70 @@
+:root[data-theme="teal"] {
+  color-scheme: light;
+  --primary: #20ADA4;
+  --on-primary: #FFFFFF;
+  --primary-hover: #4CBDB6;
+  --primary-disabled: #79CDC8;
+  --selected-background: #D2EEEC;
+  --hover-background: #E8F6F5;
+  --secondary: #FFFFFF;
+  --on-secondary: #1A1A1A;
+  --accent: #20ADA4;
+  --ai-cyan: #00D9C7;
+  --ai-blue: #3454D1;
+  --ai-purple: #9826CF;
+  --background: #F7F8FA;
+  --on-background: #1A1A1A;
+  --surface: #FFFFFF;
+  --on-surface: #1A1A1A;
+  --surface-muted: #F9FAFC;
+  --on-surface-muted: #666666;
+  --opened-alert-background: #F3E8FF;
+  --outline: #DBDBDB;
+  --table-divider: #F2F2F2;
+  --outline-strong: #D9D9D9;
+  --error: #FD6866;
+  --on-error: #FFFFFF;
+  --error-container: #FEF0F0;
+  --on-error-container: #8A1C1C;
+  --warning: #FFC06A;
+  --on-warning: #FFFFFF;
+  --warning-container: #FDF6EC;
+  --on-warning-container: #7A4500;
+  --info: #488BFF;
+  --info-container: #ECF5FF;
+  --on-info-container: #004A8C;
+  --success: #33D1BE;
+  --on-success: #FFFFFF;
+  --success-container: #E8F6F5;
+  --on-success-container: #007C73;
+  --overlay: #00142D;
+  --tooltip: #000000;
+
+  --primary-foreground: var(--on-primary);
+  --secondary-foreground: var(--on-secondary);
+  --foreground: var(--on-background);
+  --card: var(--surface);
+  --card-foreground: var(--on-surface);
+  --popover: var(--surface);
+  --popover-foreground: var(--on-surface);
+  --muted: var(--surface-muted);
+  --muted-foreground: var(--on-surface-muted);
+  --accent-foreground: var(--on-surface);
+  --destructive: var(--error);
+  --border: var(--outline);
+  --input: var(--outline-strong);
+  --ring: var(--primary);
+}
+[data-theme="teal"] .summary-link { text-decoration-color: var(--primary); }
+[data-theme="teal"] .summary-link:hover { color: var(--on-success-container); }
+[data-theme="teal"] [data-slot="button"][data-variant="outline"] { background: var(--surface); }
+[data-theme="teal"] [data-slot="button"]:is([data-variant="outline"],[data-variant="ghost"]):hover,
+[data-theme="teal"] [role="menuitemradio"][data-highlighted] { background: var(--hover-background); }
+[data-theme="teal"] [data-slot="button"][data-variant="default"]:hover { background: var(--primary-hover); }
+[data-theme="teal"] [data-slot="button"][data-variant="default"]:disabled { background: var(--primary-disabled); opacity: 1; }
+[data-theme="teal"] [role="menuitemradio"][aria-checked="true"],
+[data-theme="teal"] [data-turn]:focus { background: var(--selected-background); }
+[data-theme="teal"] [data-turn] { border-color: var(--table-divider); }
+[data-theme="teal"] [data-slot="dialog-overlay"] { background: color-mix(in srgb, var(--overlay) 46%, transparent); }
+[data-theme="teal"] [data-slot="dialog-content"] { background: var(--surface); }
+[data-theme="teal"] [data-speaker="发言人1"] { --speaker-fill: var(--info-container); --speaker-marker: var(--info); }

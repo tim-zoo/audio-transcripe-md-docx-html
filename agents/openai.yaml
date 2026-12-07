@@ -1,0 +1,8 @@
+interface:
+  display_name: "录音转写"
+  short_description: "本地转写录音并区分发言人，交付摘要、完整转录和离线网页"
+  default_prompt: "使用 $audio-transcripe-md-docx-html 转写我提供的录音，整理摘要和全文，导出 Markdown、Word 和离线 HTML。"
+  brand_color: "#20ADA4"
+
+policy:
+  allow_implicit_invocation: true
